@@ -1,0 +1,24 @@
+﻿@{
+    Layout = "~/Views/Shared/_MyLayout.cshtml";
+    ViewBag.Title = "Результат из Cookie";
+}
+
+<h2>Информация о последнем вычислении (Cookie)</h2>
+
+<div>
+    <h3>Исходная строка:</h3>
+    <p style="font-size: 16px;">@ViewBag.RawExpression</p>
+</div>
+
+<div>
+    <h3>После обработки (замена знака на слово):</h3>
+    <p style="font-size: 16px; font-weight: bold;">@ViewBag.ProcessedExpression</p>
+</div>
+
+<div style="margin-top: 20px;">
+    @Html.ActionLink("Вернуться к калькулятору", "Index")
+</div>
+
+@section Footer {
+    <p>Страница результатов</p>
+}

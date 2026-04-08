@@ -1,0 +1,53 @@
+﻿@model MvcCalculatorLab.Models.CalculatorModel
+@{
+    Layout = "~/Views/Shared/_MyLayout.cshtml";
+    ViewBag.Title = "Калькулятор";
+}
+
+<h2>Калькулятор (sbyte, double)</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.ValidationSummary(true, "Исправьте следующие ошибки:", new { @class = "validation-summary-errors" })
+
+    <div>
+        @Html.LabelFor(m => m.Operand1)
+        @Html.TextBoxFor(m => m.Operand1, new { @class = "text-box-style" })
+        @Html.ValidationMessageFor(m => m.Operand1, "", new { @class = "field-validation-error" })
+    </div>
+    <div>
+        @Html.LabelFor(m => m.Operand2)
+        @Html.TextBoxFor(m => m.Operand2, new { @class = "text-box-style" })
+        @Html.ValidationMessageFor(m => m.Operand2, "", new { @class = "field-validation-error" })
+    </div>
+    <div>
+        @Html.LabelFor(m => m.Operation)
+        @Html.DropDownListFor(m => m.Operation, new SelectList(new[] { "+", "-", "*", "/" }), "Выберите действие", new { @class = "text-box-style" })
+        @Html.ValidationMessageFor(m => m.Operation, "", new { @class = "field-validation-error" })
+    </div>
+    <div>
+        <button type="submit" name="actionType" value="Вычислить">Вычислить</button>
+        <button type="submit" name="actionType" value="Очистить">Очистить</button>
+    </div>
+}
+
+@if (Model != null && Model.Result != 0)
+{
+    <h3>Результат: @Model.Result</h3>
+    if (Model.Result == (double)ViewBag.CompareValue)
+    {
+        <p style="color: green;">Сообщение: Результат совпадает с контрольным значением @ViewBag.CompareValue</p>
+    }
+    else
+    {
+        <p style="color: blue;">Сообщение: Результат отличается от контрольного значения @ViewBag.CompareValue</p>
+    }
+}
+
+<div style="margin-top: 20px;">
+    @Html.ActionLink("Показать последний результат (Cookie)", "ShowResult")
+</div>
+
+@section Footer {
+    <p>Лабораторная работа MVC 5</p>
+}

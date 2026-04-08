@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35130.168
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MvcCalculatorLab", "MvcCalculatorLab.csproj", "{B7E54351-D96D-4C26-B877-8F52B9DEFD49}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B7E54351-D96D-4C26-B877-8F52B9DEFD49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7E54351-D96D-4C26-B877-8F52B9DEFD49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7E54351-D96D-4C26-B877-8F52B9DEFD49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7E54351-D96D-4C26-B877-8F52B9DEFD49}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7FE89C3D-F2D6-49D2-B66E-F6A1B3DEE460}
+	EndGlobalSection
+EndGlobal
